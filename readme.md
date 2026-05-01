@@ -50,6 +50,7 @@ pip install -r requirements.txt
 2. Create a `.env` file:
 ```
 GROQ_API_KEY=your_groq_api_key_here
+PINECONE_API_KEY=your_key 
 ```
 
 3. Run the chatbot:
